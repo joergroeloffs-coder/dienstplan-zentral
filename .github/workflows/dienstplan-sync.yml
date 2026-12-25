@@ -1,0 +1,54 @@
+name: Dienstplan Sync (zentral)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - dienstplan_cloud_sync.py
+      - personen.json
+      - .github/workflows/dienstplan-sync.yml
+  schedule:
+    # Alle 2 Stunden - ein zentraler Abruf fuer alle Personen.
+    - cron: "7 */2 * * *"
+
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+# Verhindert, dass ein manuell gestarteter Lauf mit dem Zeitplan kollidiert.
+concurrency:
+  group: dienstplan-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run sync
+        env:
+          WDR_USER: ${{ secrets.WDR_USER }}
+          WDR_PASS: ${{ secrets.WDR_PASS }}
+        run: python dienstplan_cloud_sync.py
+      - name: Commit and push changes
+        run: |
+          git config user.name "dienstplan-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A docs state.json
+          if git diff --quiet --cached; then
+            echo "Keine Aenderungen."
+            exit 0
+          fi
+          git commit -m "Dienstplan aktualisiert"
+          git pull --rebase --autostash
+          git push
