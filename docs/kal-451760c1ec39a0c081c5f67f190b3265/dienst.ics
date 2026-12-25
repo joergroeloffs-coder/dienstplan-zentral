@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dienstplan Sync//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dienst
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dienstplan-2026-W50@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261212
+SUMMARY:Dienst auf HILLIGENLEI
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\n\nBesatzung:\nNK Stier\, Falk\nNEO Kohn\, Jores\nTLM Latza\, Thore\nNWB* Lanfer\, Bastian\n\nVorwoche (steigt aus):\nNK Hecking\, Ralph-Uwe\nNEO Sklorz\, Nico\nTLM Possel\, Björn\nNWB* Emme\, Marcel
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W53@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261231
+SUMMARY:Dienst auf HILLIGENLEI
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\n\nBesatzung:\nNK Stier\, Falk\nNEO Sklorz\, Nico\nTLM Wassmann\, Simon\nNWB* Emme\, Marcel\n\nVorwoche (steigt aus):\nNK Sander\, Maximilian\nNEO Kohn\, Jores\nTLM Latza\, Thore\nNWB* Lanfer\, Bastian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W02@wdr-besatzungsliste
+DTSTAMP:20261221T182900Z
+LAST-MODIFIED:20261221T182900Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270116
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 2/2027\, Stand: 2026-12-21 18:29\, Datei: 02KW2027 1. Änderung.pdf\n\nBesatzung:\nNK Stier\, Falk\nNEO Hacht\, Ole von\nTLM Trost\, Adrian\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Allwörden\, André von\nNWB* Heidemann\, Marcel\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Isermann\, Tobias\nGSM Peters\, Olaf\nNWB Wendt\, Katja\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse ab 04.01
+END:VEVENT
+END:VCALENDAR
