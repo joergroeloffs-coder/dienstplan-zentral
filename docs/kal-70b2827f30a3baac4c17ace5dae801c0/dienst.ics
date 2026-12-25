@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dienstplan Sync//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dienst
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dienstplan-2027-W02@wdr-besatzungsliste
+DTSTAMP:20261221T182900Z
+LAST-MODIFIED:20261221T182900Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270116
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 2/2027\, Stand: 2026-12-21 18:29\, Datei: 02KW2027 1. Änderung.pdf\n\nBesatzung:\nNK Heimann\, Mark\nNEO Gleike\, Falco\nTLM Adam\, Matthies\nTWB Christiansen\, Uwe\nNWB Hansen\, Frithjof\nNWB Spellien\, Henning\nNWB* Müller\, Jan\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami
+END:VEVENT
+END:VCALENDAR
