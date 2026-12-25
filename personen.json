@@ -18,5 +18,15 @@
     "key": "bersuch",
     "name_fragment": "Bersuch",
     "slug": "kal-3e80c1ec9e10f0fa044f8ef696ec5fbc"
+  },
+  {
+    "key": "spangenberg",
+    "name_fragment": "Spangenberg",
+    "slug": "kal-0159cce3aa1665693cf86e6c99459ecb"
+  },
+  {
+    "key": "mueller",
+    "name_fragment": "Müller",
+    "slug": "kal-70b2827f30a3baac4c17ace5dae801c0"
   }
 ]
