@@ -28,5 +28,280 @@
     "key": "mueller",
     "name_fragment": "Müller",
     "slug": "kal-70b2827f30a3baac4c17ace5dae801c0"
+  },
+  {
+    "key": "adam",
+    "name_fragment": "Adam",
+    "slug": "kal-23464dded81729582266206d2b119ea7"
+  },
+  {
+    "key": "albrecht",
+    "name_fragment": "Albrecht",
+    "slug": "kal-ad6062844c044156fd896bbff6f34201"
+  },
+  {
+    "key": "anders",
+    "name_fragment": "Anders",
+    "slug": "kal-6142d9174db563c3cac983e288f95b20"
+  },
+  {
+    "key": "andresen",
+    "name_fragment": "Andresen",
+    "slug": "kal-e39dedcca4cca1fd4b09d68a660d28b2"
+  },
+  {
+    "key": "ben_saber",
+    "name_fragment": "Ben Saber",
+    "slug": "kal-258c54d6c64e1dfed5fd96f95a959afc"
+  },
+  {
+    "key": "blank",
+    "name_fragment": "Blank",
+    "slug": "kal-bd98ec9744d042883ad9a79d20d24158"
+  },
+  {
+    "key": "blaue",
+    "name_fragment": "Blaue",
+    "slug": "kal-ae512db5d6ed56aa3402a3c4ed199644"
+  },
+  {
+    "key": "bohn",
+    "name_fragment": "Bohn",
+    "slug": "kal-654c082fc13ef51dd8127f6d3f020b94"
+  },
+  {
+    "key": "borgards",
+    "name_fragment": "Borgards",
+    "slug": "kal-383b6802cf42a3715d7bdb83f82fa367"
+  },
+  {
+    "key": "bukowicki",
+    "name_fragment": "Bukowicki",
+    "slug": "kal-3a510c7a092c607fd510c94778523d82"
+  },
+  {
+    "key": "christiansen",
+    "name_fragment": "Christiansen",
+    "slug": "kal-d94789073b3e62a5c3329b3532a0209b"
+  },
+  {
+    "key": "donau",
+    "name_fragment": "Donau",
+    "slug": "kal-955131650a1b2e07b6b5867b9a2ee91d"
+  },
+  {
+    "key": "englmaier",
+    "name_fragment": "Englmaier",
+    "slug": "kal-84745199824c6fe62a949c1c1fa4adef"
+  },
+  {
+    "key": "erichsen",
+    "name_fragment": "Erichsen",
+    "slug": "kal-758f0e0eb05321f7affa10e8e83e4368"
+  },
+  {
+    "key": "fabrizius",
+    "name_fragment": "Fabrizius",
+    "slug": "kal-c243c63617f41249ad5ea02a5f4810a6"
+  },
+  {
+    "key": "faltings",
+    "name_fragment": "Faltings",
+    "slug": "kal-2cb209558a81ddc6c8be17a0c1adf864"
+  },
+  {
+    "key": "fruechtnicht",
+    "name_fragment": "Früchtnicht",
+    "slug": "kal-700e20d4045c456a6fa9f476a9708f5a"
+  },
+  {
+    "key": "geiler",
+    "name_fragment": "Geiler",
+    "slug": "kal-7c1cc8f586141208575663190b055a9b"
+  },
+  {
+    "key": "gleike",
+    "name_fragment": "Gleike",
+    "slug": "kal-73486205426347df4d0baddf011dda8b"
+  },
+  {
+    "key": "hansen_boy_simon",
+    "name_fragment": "Hansen, Boy Simon",
+    "slug": "kal-6c846fa8a9a746eda2721fa3df97ce22"
+  },
+  {
+    "key": "hansen_frithjof",
+    "name_fragment": "Hansen, Frithjof",
+    "slug": "kal-3d8b572cac09bc10e8d3d564938e2888"
+  },
+  {
+    "key": "heidemann",
+    "name_fragment": "Heidemann",
+    "slug": "kal-fe72e777687f80fbfaff623354cc14de"
+  },
+  {
+    "key": "heimann",
+    "name_fragment": "Heimann",
+    "slug": "kal-7d963f6606744fe0fc82cad02bc7773c"
+  },
+  {
+    "key": "hellmann",
+    "name_fragment": "Hellmann",
+    "slug": "kal-605a933d394c4e7ad790896162751907"
+  },
+  {
+    "key": "helms",
+    "name_fragment": "Helms",
+    "slug": "kal-7ead4795bcabd568e7982587250ad5a7"
+  },
+  {
+    "key": "hinrichsen",
+    "name_fragment": "Hinrichsen",
+    "slug": "kal-79a942fb1ff2a9130ec06cf7eca6b0a1"
+  },
+  {
+    "key": "isermann",
+    "name_fragment": "Isermann",
+    "slug": "kal-cc9c0108ea7a072f354ff623fe850bb4"
+  },
+  {
+    "key": "jacobsen",
+    "name_fragment": "Jacobsen",
+    "slug": "kal-6495c5655d3f20e274d23fe24eff4a7d"
+  },
+  {
+    "key": "jaehnig",
+    "name_fragment": "Jähnig",
+    "slug": "kal-9535b7b0ebf06b226bc57d17052d5685"
+  },
+  {
+    "key": "kohn_marco",
+    "name_fragment": "Kohn, Marco",
+    "slug": "kal-3513f4169c0915d7acbb1125236ce812"
+  },
+  {
+    "key": "kohn_otis",
+    "name_fragment": "Kohn, Otis",
+    "slug": "kal-ccb53e89a134094fef4c7b177039f861"
+  },
+  {
+    "key": "krauledat",
+    "name_fragment": "Krauledat",
+    "slug": "kal-060de63525db84d82fe0814c374d01f3"
+  },
+  {
+    "key": "liebenow",
+    "name_fragment": "Liebenow",
+    "slug": "kal-52edbc09d5e86f038d69c205f2b68d03"
+  },
+  {
+    "key": "matthiesen",
+    "name_fragment": "Matthiesen",
+    "slug": "kal-1630bf1382c21d256545cf5623f44697"
+  },
+  {
+    "key": "peikert",
+    "name_fragment": "Peikert",
+    "slug": "kal-415506ff56ed203d6aff3412d0fb3107"
+  },
+  {
+    "key": "peters_harro",
+    "name_fragment": "Peters, Harro",
+    "slug": "kal-43a75f6f3c1b2579b855eb40ced21419"
+  },
+  {
+    "key": "peters_olaf",
+    "name_fragment": "Peters, Olaf",
+    "slug": "kal-82e6cc71dbee6757517c575d66d06b6b"
+  },
+  {
+    "key": "petersen_dennis",
+    "name_fragment": "Petersen, Dennis",
+    "slug": "kal-625d93c429b94fc84b6e58ce563c1dae"
+  },
+  {
+    "key": "petersen_lukas",
+    "name_fragment": "Petersen, Lukas",
+    "slug": "kal-b7a48d33dc2eba11df9bbf20d78063a3"
+  },
+  {
+    "key": "petersen_ralf",
+    "name_fragment": "Petersen, Ralf",
+    "slug": "kal-8ccb5123d9144b3d138cd1cd618ea4d8"
+  },
+  {
+    "key": "pfeifer",
+    "name_fragment": "Pfeifer",
+    "slug": "kal-0cb45a69ed0927754d531f213dd58531"
+  },
+  {
+    "key": "porath",
+    "name_fragment": "Porath",
+    "slug": "kal-07b4276742d525ff74710349c27c1f89"
+  },
+  {
+    "key": "possel",
+    "name_fragment": "Possel",
+    "slug": "kal-8c69dcc09c11de4419204118a3ac6ce7"
+  },
+  {
+    "key": "romischke",
+    "name_fragment": "Romischke",
+    "slug": "kal-a01a81443d6fe8ee05ab1dc0eeb7b104"
+  },
+  {
+    "key": "schumacher",
+    "name_fragment": "Schumacher",
+    "slug": "kal-95af8b6b3dc1795f0a1ce876c528c292"
+  },
+  {
+    "key": "schaefer",
+    "name_fragment": "Schäfer",
+    "slug": "kal-397ebc6c96491c2c580d03d0e55b04a4"
+  },
+  {
+    "key": "silberstein",
+    "name_fragment": "Silberstein",
+    "slug": "kal-b98299fab28e865df009298e437ab66d"
+  },
+  {
+    "key": "spellien",
+    "name_fragment": "Spellien",
+    "slug": "kal-b74ec0f11b9594ff434b0b5fa3b486b4"
+  },
+  {
+    "key": "strobel",
+    "name_fragment": "Strobel",
+    "slug": "kal-9f3a49da89e9a64875d19f2b22d4b10f"
+  },
+  {
+    "key": "szoenyi",
+    "name_fragment": "Szönyi",
+    "slug": "kal-1bc387186622ad0abaf1d72b4fef66fb"
+  },
+  {
+    "key": "trost",
+    "name_fragment": "Trost",
+    "slug": "kal-dc0b40197c58e61cbf6354f808d3101c"
+  },
+  {
+    "key": "wabnitz",
+    "name_fragment": "Wabnitz",
+    "slug": "kal-2c93d3d6c39702c3b805ee43457499ba"
+  },
+  {
+    "key": "wassmann",
+    "name_fragment": "Wassmann",
+    "slug": "kal-f67c7268bf18fa742bd0f92a5b152ad9"
+  },
+  {
+    "key": "wendt",
+    "name_fragment": "Wendt",
+    "slug": "kal-74410fe037e2691dea01d223145dec0a"
+  },
+  {
+    "key": "woydack",
+    "name_fragment": "Woydack",
+    "slug": "kal-fdaac585702f7a00d35dd3638fdb8f89"
   }
 ]
