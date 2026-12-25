@@ -19,9 +19,23 @@ from dienstplan_cloud_sync import (
     BASE_URL, KNOWN_RANKS, column_pairs, headers_in_band, fetch_index,
 )
 import os
+import re
 import sys
 
 HERE = Path(__file__).resolve().parent
+PERSONS_PATH = HERE / "personen.json"
+REPORT_PATH = HERE / "namens_bericht.md"
+
+# Echte Personennamen sind "Nachname, Vorname" - nur Buchstaben/Bindestrich/
+# Leerzeichen, keine Ziffern. Filtert Textreste wie "vom 11.12.-13.12.2026"
+# oder "Skora, Josse ab 04.01" (Datumszusatz in derselben Zelle) heraus.
+NAME_RE = re.compile(
+    r"^[A-ZÄÖÜ][a-zA-ZÀ-ÿß .\-]*,\s*[A-ZÄÖÜ][a-zA-ZÀ-ÿß .\-]*$"
+)
+
+
+def ist_echter_name(text):
+    return bool(NAME_RE.match(text)) and not any(c.isdigit() for c in text)
 
 
 def find_all_names(pdf):
@@ -102,6 +116,55 @@ def main():
         encoding="utf-8",
     )
     print(f"\n{len(ausgabe)} unterschiedliche Namen gefunden -> alle_namen.json")
+
+    schreibe_bericht(ausgabe)
+
+
+def schreibe_bericht(ausgabe):
+    """Vergleicht den Scan gegen personen.json und schreibt nur einen
+    Vorschlagsbericht (neu gefunden / nicht mehr gesehen). Aendert
+    personen.json NICHT automatisch - das bleibt eine bewusste, manuelle
+    Entscheidung, da dabei Personendaten angelegt/entfernt werden."""
+    persons = json.load(open(PERSONS_PATH, encoding="utf-8"))
+    bekannte_fragmente = [p["name_fragment"].lower() for p in persons]
+
+    def abgedeckt(name):
+        name_l = name.lower()
+        return any(
+            frag.split(",")[0].strip() in name_l or name_l in frag
+            for frag in bekannte_fragmente
+        )
+
+    neue = sorted(
+        n for n in ausgabe if ist_echter_name(n) and not abgedeckt(n)
+    )
+    nicht_gesehen = sorted(
+        p["name_fragment"]
+        for p in persons
+        if not any(
+            p["name_fragment"].split(",")[0].strip().lower() in n.lower()
+            for n in ausgabe
+        )
+    )
+
+    zeilen = [
+        f"# Namens-Bericht ({date.today().isoformat()})",
+        "",
+        f"## Neu gefunden, nicht in personen.json ({len(neue)})",
+    ]
+    zeilen += [f"- {n} — Kategorien: {', '.join(ausgabe[n]['kategorien'])}" for n in neue] or ["(keine)"]
+    zeilen += [
+        "",
+        f"## In personen.json, aber im Scan nicht mehr aufgetaucht ({len(nicht_gesehen)})",
+    ]
+    zeilen += [f"- {n}" for n in nicht_gesehen] or ["(keine)"]
+    zeilen += [
+        "",
+        "Hinweis: keine automatische Aenderung. Entscheidung und Umsetzung "
+        "(personen.json anpassen) erfolgt manuell.",
+    ]
+    REPORT_PATH.write_text("\n".join(zeilen) + "\n", encoding="utf-8")
+    print(f"Bericht geschrieben: {len(neue)} neu, {len(nicht_gesehen)} nicht mehr gesehen")
 
 
 if __name__ == "__main__":

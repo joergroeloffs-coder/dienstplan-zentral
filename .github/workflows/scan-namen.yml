@@ -1,7 +1,10 @@
-name: Scan alle Namen (einmalig)
+name: Scan alle Namen
 
 on:
   workflow_dispatch: {}
+  schedule:
+    # Einmal im Monat, am 1. um 4 Uhr UTC
+    - cron: "0 4 1 * *"
 
 permissions:
   contents: write
@@ -26,7 +29,7 @@ jobs:
         run: |
           git config user.name "dienstplan-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add alle_namen.json
+          git add alle_namen.json namens_bericht.md
           if git diff --quiet --cached; then
             echo "Keine Aenderungen."
             exit 0
