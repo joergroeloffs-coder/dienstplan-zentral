@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dienstplan Sync//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dienst
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dienstplan-2027-W01@wdr-besatzungsliste
+DTSTAMP:20261221T182700Z
+LAST-MODIFIED:20261221T182700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270109
+SUMMARY:Dienst auf Einweisung
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W02@wdr-besatzungsliste
+DTSTAMP:20261221T182900Z
+LAST-MODIFIED:20261221T182900Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270116
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 2/2027\, Stand: 2026-12-21 18:29\, Datei: 02KW2027 1. Änderung.pdf\n\nBesatzung:\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nGSM Liebenow\, Joel\nNWB Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n\nVorwoche (steigt aus):\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno ab 04.01
+END:VEVENT
+END:VCALENDAR

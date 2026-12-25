@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dienstplan Sync//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dienst
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261204@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Hansen\, Frithjof\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261205@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Hansen\, Frithjof\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261206@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Hansen\, Frithjof\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261207@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 0:29 / NW 7:03 / HW 12:49 / NW 19:30\n5:00 Wyk-Dagebüll\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:00 Wyk-Wittdün\n17:25 Wittdün-Wyk\n18:40 Wyk-Dagebüll\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Hansen\, Frithjof\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261208@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 1:12 / NW 7:51 / HW 13:35 / NW 20:13\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:00 Wyk-Wittdün\n17:25 Wittdün-Wyk\n18:40 Wyk-Dagebüll\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Hansen\, Frithjof\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261209@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 1:54 / NW 8:36 / HW 14:18 / NW 20:51\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n14:05 Dagebüll-Wyk (vorl.)\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Hansen\, Frithjof\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261210@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 2:32 / NW 9:15 / HW 14:54 / NW 21:24\n6:00 Wittdün-Wyk\n7:15 Wyk-Dagebüll\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n11:00 Dagebüll-Wyk\n12:10 Wyk-Dagebüll\n14:05 Dagebüll-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Hansen\, Frithjof\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261211@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 3:06 / NW 9:50 / HW 15:28 / NW 21:57\n6:00 Wittdün-Wyk\n7:15 Wyk-Dagebüll\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n11:00 Dagebüll-Wyk\n12:10 Wyk-Dagebüll\n14:05 Dagebüll-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n20:40 Wittdün-Wyk (vorl.)\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Hansen\, Frithjof\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W02@wdr-besatzungsliste
+DTSTAMP:20261221T182900Z
+LAST-MODIFIED:20261221T182900Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270116
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 2/2027\, Stand: 2026-12-21 18:29\, Datei: 02KW2027 1. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Schumacher\, Sascha\nTLM Erichsen\, Torge\nTWB Jacobsen\, Bernd\nGSM Petersen\, Dennis\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNWB Matthiesen\, Stephan\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda
+END:VEVENT
+END:VCALENDAR

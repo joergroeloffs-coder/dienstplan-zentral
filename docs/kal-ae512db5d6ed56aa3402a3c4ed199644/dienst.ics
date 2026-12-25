@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dienstplan Sync//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dienst
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261204@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 9:59 / NW 4:03 / HW 22:43 / NW 16:54\n6:00 Wittdün-Wyk\n7:15 Wyk-Dagebüll\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n11:00 Dagebüll-Wyk\n12:10 Wyk-Dagebüll\n14:05 Dagebüll-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n20:40 Wittdün-Wyk (vorl.)\n\nBesatzung:\nNK Blaue\, Markus\nNEO Schumacher\, Sascha\nTLM Isermann\, Tobias\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n27.11.-29.11.26\nNK Blaue\, Markus\n30.11.-01.12.26\nNK Hinrichsen\, Jesper\n02.12.-04.12.26\nNK Sander\, Maximilian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261205@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 11:06 / NW 5:13 / HW 23:41 / NW 17:55\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n\nBesatzung:\nNK Blaue\, Markus\nNEO Schumacher\, Sascha\nTLM Isermann\, Tobias\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n27.11.-29.11.26\nNK Blaue\, Markus\n30.11.-01.12.26\nNK Hinrichsen\, Jesper\n02.12.-04.12.26\nNK Sander\, Maximilian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261206@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nNW 6:13 / HW 12:01 / NW 18:45\n7:10 Wittdün-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:00 Wyk-Wittdün\n17:25 Wittdün-Wyk\n18:40 Wyk-Dagebüll\n19:45 Dagebüll-Wyk\n\nBesatzung:\nNK Blaue\, Markus\nNEO Schumacher\, Sascha\nTLM Isermann\, Tobias\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n27.11.-29.11.26\nNK Blaue\, Markus\n30.11.-01.12.26\nNK Hinrichsen\, Jesper\n02.12.-04.12.26\nNK Sander\, Maximilian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261207@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 0:29 / NW 7:03 / HW 12:49 / NW 19:30\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:50 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n\nBesatzung:\nNK Blaue\, Markus\nNEO Schumacher\, Sascha\nTLM Isermann\, Tobias\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n27.11.-29.11.26\nNK Blaue\, Markus\n30.11.-01.12.26\nNK Hinrichsen\, Jesper\n02.12.-04.12.26\nNK Sander\, Maximilian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261208@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 1:12 / NW 7:51 / HW 13:35 / NW 20:13\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:50 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n\nBesatzung:\nNK Blaue\, Markus\nNEO Schumacher\, Sascha\nTLM Isermann\, Tobias\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n27.11.-29.11.26\nNK Blaue\, Markus\n30.11.-01.12.26\nNK Hinrichsen\, Jesper\n02.12.-04.12.26\nNK Sander\, Maximilian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261209@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 1:54 / NW 8:36 / HW 14:18 / NW 20:51\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:50 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n13:20 Wyk-Dagebüll (vorl.)\n15:05 Dagebüll-Wyk\n16:00 Wyk-Wittdün\n17:25 Wittdün-Wyk\n18:40 Wyk-Dagebüll\n\nBesatzung:\nNK Blaue\, Markus\nNEO Schumacher\, Sascha\nTLM Isermann\, Tobias\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n27.11.-29.11.26\nNK Blaue\, Markus\n30.11.-01.12.26\nNK Hinrichsen\, Jesper\n02.12.-04.12.26\nNK Sander\, Maximilian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261210@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 2:32 / NW 9:15 / HW 14:54 / NW 21:24\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:00 Wyk-Wittdün\n17:25 Wittdün-Wyk\n18:40 Wyk-Dagebüll\n\nBesatzung:\nNK Blaue\, Markus\nNEO Schumacher\, Sascha\nTLM Isermann\, Tobias\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n27.11.-29.11.26\nNK Blaue\, Markus\n30.11.-01.12.26\nNK Hinrichsen\, Jesper\n02.12.-04.12.26\nNK Sander\, Maximilian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W50-20261211@wdr-besatzungsliste
+DTSTAMP:20261207T054200Z
+LAST-MODIFIED:20261207T054200Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.pdf\nFahrplan: 50. KW FAL.pdf\n\nAbfahrten:\nHW 3:06 / NW 9:50 / HW 15:28 / NW 21:57\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n\nBesatzung:\nNK Blaue\, Markus\nNEO Schumacher\, Sascha\nTLM Isermann\, Tobias\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n27.11.-29.11.26\nNK Blaue\, Markus\n30.11.-01.12.26\nNK Hinrichsen\, Jesper\n02.12.-04.12.26\nNK Sander\, Maximilian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W52-20261218@wdr-besatzungsliste
+DTSTAMP:20261221T181900Z
+LAST-MODIFIED:20261221T181900Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 52/2026\, Stand: 2026-12-21 18:19\, Datei: 52KW2026 5. Änderung.pdf\nFahrplan: 52. KW FAL.pdf\n\nAbfahrten:\nHW 7:31 / NW 1:38 / HW 20:09 / NW 14:19\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk (vorl.)\n\nBesatzung:\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Wendt\, Katja\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nTWB Jacobsen\, Bernd\nGSM Jähnig Martin\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\nAz Behrens\, Keno
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W52-20261219@wdr-besatzungsliste
+DTSTAMP:20261221T181900Z
+LAST-MODIFIED:20261221T181900Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 52/2026\, Stand: 2026-12-21 18:19\, Datei: 52KW2026 5. Änderung.pdf\nFahrplan: 52. KW FAL.pdf\n\nAbfahrten:\nHW 8:34 / NW 2:40 / HW 21:17 / NW 15:22\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n\nBesatzung:\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Wendt\, Katja\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nTWB Jacobsen\, Bernd\nGSM Jähnig Martin\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\nAz Behrens\, Keno
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W52-20261220@wdr-besatzungsliste
+DTSTAMP:20261221T181900Z
+LAST-MODIFIED:20261221T181900Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 52/2026\, Stand: 2026-12-21 18:19\, Datei: 52KW2026 5. Änderung.pdf\nFahrplan: 52. KW FAL.pdf\n\nAbfahrten:\nHW 9:45 / NW 3:50 / HW 22:26 / NW 16:32\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n13:20 Wyk-Dagebüll (vorl.)\n15:05 Dagebüll-Wyk\n\nBesatzung:\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Wendt\, Katja\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nTWB Jacobsen\, Bernd\nGSM Jähnig Martin\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\nAz Behrens\, Keno
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W52-20261221@wdr-besatzungsliste
+DTSTAMP:20261221T181900Z
+LAST-MODIFIED:20261221T181900Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 52/2026\, Stand: 2026-12-21 18:19\, Datei: 52KW2026 5. Änderung.pdf\nFahrplan: 52. KW FAL.pdf\n\nAbfahrten:\nHW 10:55 / NW 5:02 / HW 23:31 / NW 17:40\n5:00 Wyk-Dagebüll\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:00 Wyk-Wittdün\n17:25 Wittdün-Wyk\n18:40 Wyk-Dagebüll\n\nBesatzung:\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Wendt\, Katja\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nTWB Jacobsen\, Bernd\nGSM Jähnig Martin\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\nAz Behrens\, Keno
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W52-20261222@wdr-besatzungsliste
+DTSTAMP:20261221T181900Z
+LAST-MODIFIED:20261221T181900Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 52/2026\, Stand: 2026-12-21 18:19\, Datei: 52KW2026 5. Änderung.pdf\nFahrplan: 52. KW FAL.pdf\n\nAbfahrten:\nNW 6:12 / HW 12:01 / NW 18:46\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:00 Wyk-Wittdün\n17:25 Wittdün-Wyk\n18:40 Wyk-Dagebüll\n\nBesatzung:\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Wendt\, Katja\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nTWB Jacobsen\, Bernd\nGSM Jähnig Martin\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\nAz Behrens\, Keno
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W52-20261223@wdr-besatzungsliste
+DTSTAMP:20261221T181900Z
+LAST-MODIFIED:20261221T181900Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 52/2026\, Stand: 2026-12-21 18:19\, Datei: 52KW2026 5. Änderung.pdf\nFahrplan: 52. KW FAL.pdf\n\nAbfahrten:\nHW 0:32 / NW 7:17 / HW 13:03 / NW 19:46\n6:10 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:35 Wyk-Wittdün\n12:05 Wittdün-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:00 Wyk-Wittdün\n17:26 Wittdün-Wyk\n18:40 Wyk-Dagebüll\n19:45 Dagebüll-Wyk\n\nBesatzung:\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Wendt\, Katja\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno\n\nVorwoche (steigt aus):\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nTWB Jacobsen\, Bernd\nGSM Jähnig Martin\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\nAz Behrens\, Keno
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01@wdr-besatzungsliste
+DTSTAMP:20261221T182700Z
+LAST-MODIFIED:20261221T182700Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270109
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\n\nBesatzung:\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno ab 04.01\n\nVorwoche (steigt aus):\nNK Faltings\, Jan\nNEO Schumacher\, Sascha\nTLM Possel\, Björn\nTWB Jacobsen\, Bernd\nGSM Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\nAz Behrens\, Keno
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W03@wdr-besatzungsliste
+DTSTAMP:20261221T182900Z
+LAST-MODIFIED:20261221T182900Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270123
+SUMMARY:Dienst auf NORDERAUE
+DESCRIPTION:KW 3/2027\, Stand: 2026-12-21 18:29\, Datei: 03KW2027.pdf\n\nBesatzung:\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Wendt\, Katja\nNWB* Moths\, Holger\n\nVorwoche (steigt aus):\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nGSM Liebenow\, Joel\nNWB Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr
+END:VEVENT
+END:VCALENDAR

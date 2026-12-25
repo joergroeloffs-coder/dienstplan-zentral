@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dienstplan Sync//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dienst
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dienstplan-2026-W53-20261223@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nBesatzung:\nNK Krauledat\, Norbert\nNEO Szönyi\, Daniel\nTLM Adam\, Matthies\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Spellien\, Henning\nNWB* Heidemann\, Marcel\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W53-20261224@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nBesatzung:\nNK Krauledat\, Norbert\nNEO Szönyi\, Daniel\nTLM Adam\, Matthies\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Spellien\, Henning\nNWB* Heidemann\, Marcel\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W53-20261225@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 2:18 / NW 9:10 / HW 14:53 / NW 21:29\n9:30 Wittdün-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n13:20 Wyk-Dagebüll\n14:05 Dagebüll-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n20:40 Wittdün-Wyk (vorl.)\n\nBesatzung:\nNK Krauledat\, Norbert\nNEO Szönyi\, Daniel\nTLM Adam\, Matthies\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Spellien\, Henning\nNWB* Heidemann\, Marcel\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W53-20261226@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 3:08 / NW 10:05 / HW 15:46 / NW 22:20\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n12:55 Wyk-Wittdün\n14:05 Wittdün-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n20:40 Wittdün-Wyk (vorl.)\n\nBesatzung:\nNK Krauledat\, Norbert\nNEO Szönyi\, Daniel\nTLM Adam\, Matthies\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Spellien\, Henning\nNWB* Heidemann\, Marcel\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W53-20261227@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 4:01 / NW 10:59 / HW 16:38 / NW 23:09\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n12:55 Wyk-Wittdün\n14:05 Wittdün-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n20:40 Wittdün-Wyk (vorl.)\n\nBesatzung:\nNK Krauledat\, Norbert\nNEO Szönyi\, Daniel\nTLM Adam\, Matthies\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Spellien\, Henning\nNWB* Heidemann\, Marcel\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W53-20261228@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 4:52 / NW 11:48 / HW 17:27 / NW 23:53\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:30 Wyk-Dagebüll\n17:30 Dagebüll-Wyk\n18:40 Wyk-Dagebüll (vorl.)\n20:00 Dagebüll-Wyk\n\nBesatzung:\nNK Krauledat\, Norbert\nNEO Szönyi\, Daniel\nTLM Adam\, Matthies\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Spellien\, Henning\nNWB* Heidemann\, Marcel\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W53-20261229@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 5:39 / HW 18:12 / NW 12:32\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:30 Wyk-Dagebüll (vorl.)\n17:30 Dagebüll-Wyk\n\nBesatzung:\nNK Krauledat\, Norbert\nNEO Szönyi\, Daniel\nTLM Adam\, Matthies\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Spellien\, Henning\nNWB* Heidemann\, Marcel\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2026-W53-20261230@wdr-besatzungsliste
+DTSTAMP:20261222T095500Z
+LAST-MODIFIED:20261222T095500Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Dienst auf UTHLANDE
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 6:24 / NW 0:36 / HW 18:59 / NW 13:17\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n\nBesatzung:\nNK Krauledat\, Norbert\nNEO Szönyi\, Daniel\nTLM Adam\, Matthies\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Spellien\, Henning\nNWB* Heidemann\, Marcel\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse
+END:VEVENT
+END:VCALENDAR

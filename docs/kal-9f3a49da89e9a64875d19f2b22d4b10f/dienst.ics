@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dienstplan Sync//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dienst
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dienstplan-2026-W51@wdr-besatzungsliste
+DTSTAMP:20261210T165300Z
+LAST-MODIFIED:20261210T165300Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dienst auf HILLIGENLEI
+DESCRIPTION:KW 51/2026\, Stand: 2026-12-10 16:53\, Datei: 51KW2026 3. Änderung.pdf\n\nBesatzung:\nNK Hecking\, Ralph-Uwe\nNEO Sklorz\, Nico\nTLM Strobel\, Aike\nNWB* Emme\, Marcel\n\nVorwoche (steigt aus):\nNK Stier\, Falk\nNEO Kohn\, Jores\nTLM Latza\, Thore\nNWB* Lanfer\, Bastian
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W03@wdr-besatzungsliste
+DTSTAMP:20261221T182900Z
+LAST-MODIFIED:20261221T182900Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270123
+SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
+DESCRIPTION:KW 3/2027\, Stand: 2026-12-21 18:29\, Datei: 03KW2027.pdf\n\nBesatzung:\nNK Blank\, Marc\nNEO Roeloffs\, Jörg\nTLM Strobel\, Aike\nGSM Bersuch\, Sören\nNWB Matthiesen\, Stephan\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda\n\nVorwoche (steigt aus):\nNK Englmaier\, Jan\nNEO Schumacher\, Sascha\nTLM Erichsen\, Torge\nTWB Jacobsen\, Bernd\nGSM Petersen\, Dennis\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim
+END:VEVENT
+END:VCALENDAR
