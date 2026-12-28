@@ -88,83 +88,83 @@ DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53-20261223@wdr-besatzungsliste
-DTSTAMP:20261222T095500Z
-LAST-MODIFIED:20261222T095500Z
+DTSTAMP:20261228T102300Z
+LAST-MODIFIED:20261228T102300Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\, 53. KW FAL 1. Aend. Di.\, 29.12.2026.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53-20261224@wdr-besatzungsliste
-DTSTAMP:20261222T095500Z
-LAST-MODIFIED:20261222T095500Z
+DTSTAMP:20261228T102300Z
+LAST-MODIFIED:20261228T102300Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\, 53. KW FAL 1. Aend. Di.\, 29.12.2026.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53-20261225@wdr-besatzungsliste
-DTSTAMP:20261222T095500Z
-LAST-MODIFIED:20261222T095500Z
+DTSTAMP:20261228T102300Z
+LAST-MODIFIED:20261228T102300Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\, 53. KW FAL 1. Aend. Di.\, 29.12.2026.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53-20261226@wdr-besatzungsliste
-DTSTAMP:20261222T095500Z
-LAST-MODIFIED:20261222T095500Z
+DTSTAMP:20261228T102300Z
+LAST-MODIFIED:20261228T102300Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 3:08 / NW 10:05 / HW 15:46 / NW 22:20\n7:15 Wyk-Dagebüll (vorl.)\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n10:45 Dagebüll-Wyk\n12:00 Wyk-Dagebüll\n13:00 Dagebüll-Wyk (direkt)\n14:45 Wittdün-Wyk (direkt)\n16:30 Dagebüll-Wyk (direkt)\n19:45 Dagebüll-Wyk\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\, 53. KW FAL 1. Aend. Di.\, 29.12.2026.pdf\n\nAbfahrten:\nHW 3:08 / NW 10:05 / HW 15:46 / NW 22:20\n7:15 Wyk-Dagebüll (vorl.)\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n10:45 Dagebüll-Wyk\n12:00 Wyk-Dagebüll\n13:00 Dagebüll-Wyk (direkt)\n14:45 Wittdün-Wyk (direkt)\n16:30 Dagebüll-Wyk (direkt)\n19:45 Dagebüll-Wyk\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53-20261227@wdr-besatzungsliste
-DTSTAMP:20261222T095500Z
-LAST-MODIFIED:20261222T095500Z
+DTSTAMP:20261228T102300Z
+LAST-MODIFIED:20261228T102300Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 4:01 / NW 10:59 / HW 16:38 / NW 23:09\n5:00 Wyk-Dagebüll (vorl.)\n6:00 Dagebüll-Wyk\n7:15 Wyk-Dagebüll (vorl.)\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n10:45 Dagebüll-Wyk\n12:00 Wyk-Dagebüll\n13:00 Dagebüll-Wyk (direkt)\n14:45 Wittdün-Wyk (direkt)\n16:30 Dagebüll-Wyk (direkt)\n19:45 Dagebüll-Wyk\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\, 53. KW FAL 1. Aend. Di.\, 29.12.2026.pdf\n\nAbfahrten:\nHW 4:01 / NW 10:59 / HW 16:38 / NW 23:09\n5:00 Wyk-Dagebüll (vorl.)\n6:00 Dagebüll-Wyk\n7:15 Wyk-Dagebüll (vorl.)\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n10:45 Dagebüll-Wyk\n12:00 Wyk-Dagebüll\n13:00 Dagebüll-Wyk (direkt)\n14:45 Wittdün-Wyk (direkt)\n16:30 Dagebüll-Wyk (direkt)\n19:45 Dagebüll-Wyk\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53-20261228@wdr-besatzungsliste
-DTSTAMP:20261222T095500Z
-LAST-MODIFIED:20261222T095500Z
+DTSTAMP:20261228T102300Z
+LAST-MODIFIED:20261228T102300Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 4:52 / NW 11:48 / HW 17:27 / NW 23:53\n6:00 Wyk-Dagebüll (vorl.)\n7:15 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n12:55 Wyk-Wittdün\n14:05 Wittdün-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:15 Wyk-Dagebüll (vorl.)\n20:00 Dagebüll-Wyk\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\, 53. KW FAL 1. Aend. Di.\, 29.12.2026.pdf\n\nAbfahrten:\nHW 4:52 / NW 11:48 / HW 17:27 / NW 23:53\n6:00 Wyk-Dagebüll (vorl.)\n7:15 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n12:55 Wyk-Wittdün\n14:05 Wittdün-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:15 Wyk-Dagebüll (vorl.)\n20:00 Dagebüll-Wyk\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53-20261229@wdr-besatzungsliste
-DTSTAMP:20261222T095500Z
-LAST-MODIFIED:20261222T095500Z
+DTSTAMP:20261228T102300Z
+LAST-MODIFIED:20261228T102300Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nAbfahrten:\nHW 5:39 / HW 18:12 / NW 12:32\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n12:55 Wyk-Wittdün\n14:05 Wittdün-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll (vorl.)\n18:45 Dagebüll-Wyk\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\, 53. KW FAL 1. Aend. Di.\, 29.12.2026.pdf\n\nAbfahrten:\nHW 5:39 / HW 18:12 / NW 12:32\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n12:55 Wyk-Wittdün\n14:05 Wittdün-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll (vorl.)\n18:45 Dagebüll-Wyk\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53-20261230@wdr-besatzungsliste
-DTSTAMP:20261222T095500Z
-LAST-MODIFIED:20261222T095500Z
+DTSTAMP:20261228T102300Z
+LAST-MODIFIED:20261228T102300Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\nFahrplan: 53. KW FAL Weihnachten u. Neujahr.pdf\, 53. KW FAL 1. Aend. Di.\, 29.12.2026.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2027-W01@wdr-besatzungsliste
