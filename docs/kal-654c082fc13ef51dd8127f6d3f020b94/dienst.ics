@@ -147,13 +147,103 @@ SUMMARY:Dienst auf UTHLANDE
 DESCRIPTION:KW 52/2026\, Stand: 2026-12-21 18:19\, Datei: 52KW2026 5. Änderung.pdf\nFahrplan: 52. KW FAL.pdf\n\nAbfahrten:\nHW 0:32 / NW 7:17 / HW 13:03 / NW 19:46\n6:00 Wittdün-Wyk\n7:15 Wyk-Dagebüll\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n11:00 Dagebüll-Wyk\n12:10 Wyk-Dagebüll\n14:05 Dagebüll-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün\n\nBesatzung:\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Trost\, Adrian\nGSM Peters\, Olaf\nNWB Bohn\, Hauke\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse\n\nVorwoche (steigt aus):\nNK Heimann\, Mark\nNEO Szönyi\, Daniel\nTLM Petersen\, Lukas\nGSM Romischke\, Willi\nNWB Spellien\, Henning\nNWB Woydack\, Ole\nNWB* Ben Saber\, Sami\nAz Skora\, Josse
 END:VEVENT
 BEGIN:VEVENT
-UID:dienstplan-2027-W01@wdr-besatzungsliste
-DTSTAMP:20261221T182700Z
-LAST-MODIFIED:20261221T182700Z
-SEQUENCE:0
+UID:dienstplan-2027-W01-20261230@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20261231@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20270101@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20270102@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nAbfahrten:\nHW 9:02 / NW 3:06 / HW 21:39 / NW 15:51\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:45 Wyk-Dagebüll\n11:45 Dagebüll-Wyk (direkt)\n13:30 Wittdün-Wyk (direkt)\n15:05 Dagebüll-Wyk\n16:30 Wyk-Dagebüll\n17:40 Dagebüll-Wyk (vorl.)\n18:40 Wyk-Dagebüll\n19:45 Dagebüll-Wyk (vorl.)\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20270103@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nAbfahrten:\nHW 10:10 / NW 4:12 / HW 22:46 / NW 16:55\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk (vorl.)\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk\n10:45 Wyk-Dagebüll\n11:45 Dagebüll-Wyk (direkt)\n13:30 Wittdün-Wyk (direkt)\n15:05 Dagebüll-Wyk\n16:30 Wyk-Dagebüll\n17:40 Dagebüll-Wyk (vorl.)\n18:40 Wyk-Dagebüll\n19:45 Dagebüll-Wyk (vorl.)\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20270104@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nAbfahrten:\nHW 11:19 / NW 5:23 / HW 23:51 / NW 17:59\n8:20 Wyk-Dagebüll\n9:35 Dagebüll-Wyk (vorl.)\n10:45 Wyk-Dagebüll\n13:30 Wittdün-Wyk (direkt)\n15:05 Dagebüll-Wyk (vorl.)\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20270105@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20270106@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20270107@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Dienst auf NORDFRIESLAND
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01-20270108@wdr-besatzungsliste
+DTSTAMP:20261229T074100Z
+LAST-MODIFIED:20261229T074100Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Dienst auf NORDFRIESLAND
-DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf\nFahrplan: 1. KW FAL Neujahr.pdf\n\nBesatzung:\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Petersen\, Ralf\nNWB Bohn\, Hauke\nNWB* Ben Saber\, Sami\n\nVorwoche (steigt aus):\nNK Hinrichsen\, Jesper\nNEO Silberstein\, Thimo\nTLM Andresen\, Dieter\nTWB Peters\, Harro\nNWB Hansen\, Kay\nNWB Petersen\, Ralf\nNWB* Ben Saber\, Sami
 END:VEVENT
 END:VCALENDAR
