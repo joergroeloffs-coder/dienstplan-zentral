@@ -88,22 +88,22 @@ DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2027-W01@wdr-besatzungsliste
-DTSTAMP:20261221T182700Z
-LAST-MODIFIED:20261221T182700Z
-SEQUENCE:0
+DTSTAMP:20261229T174200Z
+LAST-MODIFIED:20261229T174200Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270109
 SUMMARY:Besatzungsliste: Spalte unklar (bitte PDF pruefen)
-DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-29 17:42\, Datei: 01KW2027 5. Änderung.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2027-W02@wdr-besatzungsliste
-DTSTAMP:20261221T182900Z
-LAST-MODIFIED:20261221T182900Z
-SEQUENCE:0
+DTSTAMP:20261229T174300Z
+LAST-MODIFIED:20261229T174300Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270116
 SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
-DESCRIPTION:KW 2/2027\, Stand: 2026-12-21 18:29\, Datei: 02KW2027 1. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Schumacher\, Sascha\nTLM Erichsen\, Torge\nTWB Jacobsen\, Bernd\nGSM Petersen\, Dennis\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNWB Matthiesen\, Stephan\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda
+DESCRIPTION:KW 2/2027\, Stand: 2026-12-29 17:43\, Datei: 02KW2027 2. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Schumacher\, Sascha\nTLM Erichsen\, Torge\nTWB Jacobsen\, Bernd\nGSM Petersen\, Dennis\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNWB Matthiesen\, Stephan\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda
 END:VEVENT
 END:VCALENDAR

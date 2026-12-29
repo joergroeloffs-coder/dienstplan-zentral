@@ -168,12 +168,12 @@ DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2027-W02@wdr-besatzungsliste
-DTSTAMP:20261221T182900Z
-LAST-MODIFIED:20261221T182900Z
-SEQUENCE:0
+DTSTAMP:20261229T174300Z
+LAST-MODIFIED:20261229T174300Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270116
 SUMMARY:Dienst auf NORDERAUE
-DESCRIPTION:KW 2/2027\, Stand: 2026-12-21 18:29\, Datei: 02KW2027 1. Änderung.pdf\n\nBesatzung:\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nGSM Liebenow\, Joel\nNWB Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n\nVorwoche (steigt aus):\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno ab 04.01
+DESCRIPTION:KW 2/2027\, Stand: 2026-12-29 17:43\, Datei: 02KW2027 2. Änderung.pdf\n\nBesatzung:\nNK Faltings\, Jan\nNEO Geiler\, René\nTLM Possel\, Björn\nGSM Liebenow\, Joel\nNWB Früchtnicht\, Richard\nNWB Peikert\, Lars\nNWB* Bukowicki\, Piotr\n\nVorwoche (steigt aus):\nNK Blaue\, Markus\nNEO Wabnitz\, Johannes\nTLM Hansen\, Boy Simon\nGSM Borgards\, Gerd\nNWB Albrecht\, Christian\nNWB Peters\, Erk\nNWB* Wessollek\, Pierre\nAz Behrens\, Keno ab 04.01
 END:VEVENT
 END:VCALENDAR

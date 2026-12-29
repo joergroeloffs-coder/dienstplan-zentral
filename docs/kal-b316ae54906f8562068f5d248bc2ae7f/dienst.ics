@@ -88,22 +88,22 @@ DESCRIPTION:KW 50/2026\, Stand: 2026-12-07 05:42\, Datei: 50KW2026 3. Änderung.
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2027-W02@wdr-besatzungsliste
-DTSTAMP:20261221T182900Z
-LAST-MODIFIED:20261221T182900Z
-SEQUENCE:0
+DTSTAMP:20261229T174300Z
+LAST-MODIFIED:20261229T174300Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270116
 SUMMARY:Dienst auf UTHLANDE
-DESCRIPTION:KW 2/2027\, Stand: 2026-12-21 18:29\, Datei: 02KW2027 1. Änderung.pdf\n\nBesatzung:\nNK Stier\, Falk\nNEO Hacht\, Ole von\nTLM Trost\, Adrian\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Allwörden\, André von\nNWB* Heidemann\, Marcel\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Isermann\, Tobias\nGSM Peters\, Olaf\nNWB Wendt\, Katja\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse ab 04.01
+DESCRIPTION:KW 2/2027\, Stand: 2026-12-29 17:43\, Datei: 02KW2027 2. Änderung.pdf\n\nBesatzung:\nNK Stier\, Falk\nNEO Hacht\, Ole von\nTLM Trost\, Adrian\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Allwörden\, André von\nNWB* Heidemann\, Marcel\n\nVorwoche (steigt aus):\nNK Blank\, Marc\nNEO Kohn\, Otis\nTLM Isermann\, Tobias\nGSM Peters\, Olaf\nNWB Wendt\, Katja\nNWB Anders\, Frank\nNWB* Moths\, Holger\nAz Skora\, Josse ab 04.01
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2027-W03@wdr-besatzungsliste
-DTSTAMP:20261221T182900Z
-LAST-MODIFIED:20261221T182900Z
-SEQUENCE:0
+DTSTAMP:20261229T174400Z
+LAST-MODIFIED:20261229T174400Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270123
 SUMMARY:Dienst auf UTHLANDE
-DESCRIPTION:KW 3/2027\, Stand: 2026-12-21 18:29\, Datei: 03KW2027.pdf\n\nBesatzung:\nNK Sander\, Maximilian\nNEO Hacht\, Ole von\nTLM Petersen\, Lukas\nGSM Peters\, Olaf\nNWB Woydack\, Ole\nNWB Allwörden\, André von\nNWB* Heidemann\, Marcel\n\nVorwoche (steigt aus):\nNK Stier\, Falk\nNEO Hacht\, Ole von\nTLM Trost\, Adrian\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Allwörden\, André von\nNWB* Heidemann\, Marcel
+DESCRIPTION:KW 3/2027\, Stand: 2026-12-29 17:44\, Datei: 03KW2027 1.Änderung.pdf\n\nBesatzung:\nNK Sander\, Maximilian\nNEO Hacht\, Ole von\nTLM Petersen\, Lukas\nGSM Peters\, Olaf\nNWB Woydack\, Ole\nNWB Allwörden\, André von\nNWB* Heidemann\, Marcel\n\nVorwoche (steigt aus):\nNK Stier\, Falk\nNEO Hacht\, Ole von\nTLM Trost\, Adrian\nGSM Romischke\, Willi\nNWB Woydack\, Ole\nNWB Allwörden\, André von\nNWB* Heidemann\, Marcel
 END:VEVENT
 END:VCALENDAR
